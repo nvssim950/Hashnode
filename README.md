@@ -49,7 +49,3 @@ cp .env.example .env.local
 ```sh
 npm run dev
 ```
-
-## License
-
-Licensed under the [MIT license](https://github.com/akash3444/hashnode-clone/blob/main/LICENSE.md).
